@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="DataLayerExperience">
+  <DataContextMoniker Name="/DataLayerExperienceDataContext" />
+  <nestedChildShapes>
+    <classShape Id="eb66f5c3-6de1-45c3-a2fe-aba128910673" absoluteBounds="1.625, 0.875, 2, 1.9631982421875">
+      <DataClassMoniker Name="/DataLayerExperienceDataContext/UserSession" />
+      <nestedChildShapes>
+        <elementListCompartment Id="b80e9510-c6e1-45c2-b202-412ea11dae8b" absoluteBounds="1.6400000000000001, 1.335, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>
